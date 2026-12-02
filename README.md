@@ -26,22 +26,19 @@ Most of my open source starts as a fix for my own work, from AI apps and coding 
   <img src="assets/badges/examples.svg" alt="Examples" height="20">
 </p>
 
-## Latest projects
+## Featured
+
+<p><a href="https://github.com/zirkelc/16to9"><b>16to9</b></a>&nbsp; <a href="https://github.com/zirkelc/16to9"><img src="assets/icons/macos.svg" alt="macOS app" title="macOS app" height="20" align="absmiddle"></a><br>
+Resize any Mac window to an exact size or ratio, for screenshots and screen recordings</p>
+
+<p><a href="https://github.com/zirkelc/agent-journal"><b>Agent Journal</b></a>&nbsp; <a href="https://github.com/zirkelc/agent-journal"><img src="assets/icons/plugin.svg" alt="Claude plugin" title="Claude plugin" height="20" align="absmiddle"></a><br>
+A journal written by your agent. It records decisions and milestones as local markdown files</p>
 
 <p><a href="https://github.com/zirkelc/tin.so"><b>tin.so</b></a>&nbsp; <a href="https://github.com/zirkelc/tin.so"><img src="assets/icons/web.svg" alt="Web app" title="Web app" height="20" align="absmiddle"></a> <a href="https://github.com/zirkelc/tin.so"><img src="assets/icons/cli.svg" alt="CLI" title="CLI" height="20" align="absmiddle"></a><br>
 Beautiful code images. For humans and agents</p>
 
-<p><a href="https://github.com/zirkelc/agent-history"><b>Agent History</b></a>&nbsp; <a href="https://github.com/zirkelc/agent-history"><img src="assets/icons/plugin.svg" alt="Claude Code mod" title="Claude Code mod" height="20" align="absmiddle"></a><br>
-Exports your Claude Code sessions to a folder and syncs them with git</p>
-
-<p><a href="https://github.com/zirkelc/claude-quick-actions"><b>Quick Actions</b></a>&nbsp; <a href="https://github.com/zirkelc/claude-quick-actions"><img src="assets/icons/plugin.svg" alt="Claude Code mod" title="Claude Code mod" height="20" align="absmiddle"></a><br>
-One-click buttons above the Claude Code prompt for skills, prompts and shell commands</p>
-
 <p><a href="https://github.com/zirkelc/typoless"><b>Typoless</b></a>&nbsp; <a href="https://github.com/zirkelc/typoless"><img src="assets/icons/macos.svg" alt="macOS app" title="macOS app" height="20" align="absmiddle"></a><br>
 Menu bar app that fixes typos and grammar in any text field. On device, never rewrites</p>
-
-<p><a href="https://github.com/zirkelc/agent-journal"><b>Agent Journal</b></a>&nbsp; <a href="https://github.com/zirkelc/agent-journal"><img src="assets/icons/plugin.svg" alt="Claude plugin" title="Claude plugin" height="20" align="absmiddle"></a><br>
-A journal written by your agent. It records decisions and milestones as local markdown files</p>
 
 ## Projects
 
@@ -83,10 +80,10 @@ Plugins, mods and skills for Claude Code and other coding agents.
 <p><a href="https://github.com/zirkelc/agent-journal"><b>Agent Journal</b></a>&nbsp; <a href="https://github.com/zirkelc/agent-journal"><img src="assets/icons/plugin.svg" alt="Claude plugin" title="Claude plugin" height="20" align="absmiddle"></a><br>
 A journal written by your agent. It records decisions and milestones as local markdown files</p>
 
-<p><a href="https://github.com/zirkelc/agent-history"><b>Agent History</b></a>&nbsp; <a href="https://github.com/zirkelc/agent-history"><img src="assets/icons/plugin.svg" alt="Claude Code mod" title="Claude Code mod" height="20" align="absmiddle"></a><br>
+<p><a href="https://github.com/zirkelc/agent-history"><b>Agent History</b></a>&nbsp; <a href="https://github.com/zirkelc/agent-history"><img src="assets/icons/plugin.svg" alt="Claude plugin" title="Claude plugin" height="20" align="absmiddle"></a><br>
 Exports your Claude Code sessions to a folder and syncs them with git</p>
 
-<p><a href="https://github.com/zirkelc/claude-quick-actions"><b>Quick Actions</b></a>&nbsp; <a href="https://github.com/zirkelc/claude-quick-actions"><img src="assets/icons/plugin.svg" alt="Claude Code mod" title="Claude Code mod" height="20" align="absmiddle"></a><br>
+<p><a href="https://github.com/zirkelc/claude-quick-actions"><b>Quick Actions</b></a>&nbsp; <a href="https://github.com/zirkelc/claude-quick-actions"><img src="assets/icons/plugin.svg" alt="Claude plugin" title="Claude plugin" height="20" align="absmiddle"></a><br>
 One-click buttons above the Claude Code prompt for skills, prompts and shell commands</p>
 
 <p><a href="https://github.com/zirkelc/skills"><b>Skills</b></a>&nbsp; <a href="https://github.com/zirkelc/skills"><img src="assets/icons/skill.svg" alt="Agent skill" title="Agent skill" height="20" align="absmiddle"></a><br>
@@ -98,6 +95,9 @@ Marketplace for all my Claude Code plugins. Add it once, install what you want</
 ### Apps & extensions
 
 Things you install and use, not import.
+
+<p><a href="https://github.com/zirkelc/16to9"><b>16to9</b></a>&nbsp; <a href="https://github.com/zirkelc/16to9"><img src="assets/icons/macos.svg" alt="macOS app" title="macOS app" height="20" align="absmiddle"></a><br>
+Resize any Mac window to an exact size or ratio, for screenshots and screen recordings</p>
 
 <p><a href="https://github.com/zirkelc/tin.so"><b>tin.so</b></a>&nbsp; <a href="https://github.com/zirkelc/tin.so"><img src="assets/icons/web.svg" alt="Web app" title="Web app" height="20" align="absmiddle"></a> <a href="https://github.com/zirkelc/tin.so"><img src="assets/icons/cli.svg" alt="CLI" title="CLI" height="20" align="absmiddle"></a><br>
 Beautiful code images. For humans and agents</p>
