@@ -7,9 +7,9 @@
 
 Co-founder of [flyweight.io](https://flyweight.io), based in Germany.
 
-Most of my open source starts as a fix for my own work, from AI apps and coding agents to serverless backends on AWS. When a fix is useful to others, I make it a package. Together they get more than <!-- downloads -->1M<!-- /downloads --> npm downloads a month.
+Most of my open source starts as a fix for my own work, from AI apps and coding agents to serverless backends on AWS. When a fix is useful to others, I make it a package. Together they get more than <!-- downloads -->1.3M<!-- /downloads --> npm downloads a month.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/downloads-total-dark.svg"><img alt="npm downloads per month of all my packages, from 205k in May 2025 to 1.07M in October 2026" src="assets/charts/downloads-total-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/downloads-total-dark.svg"><img alt="npm downloads per month of all my packages, from 240k in June 2025 to 1.36M in November 2026" src="assets/charts/downloads-total-light.svg"></picture>
 
 <p>
   <img src="assets/badges/npm.svg" alt="npm package" height="20">
